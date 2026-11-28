@@ -1,0 +1,170 @@
+/* 1. Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* 2. Full Screen Wrapper */
+.signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f3f4f6; /* Soft modern gray */
+    padding: 20px;
+}
+
+/* 3. Main Form Card */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 32px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05), 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.container h1 {
+    text-align: center;
+    color: #111827;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+/* 4. Form Layout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* 5. Profile Image Upload Section */
+.image-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+/* The circular image wrapper */
+.image-upload div:first-child {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f9fafb;
+    border: 3px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+/* Image behavior inside the circle */
+.image-upload img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* "Upload Image" text */
+.image-upload div:last-child {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Image Hover Effects */
+.image-upload:hover div:first-child {
+    border-color: #6366f1; /* Indigo focus color */
+    transform: scale(1.05);
+}
+
+.image-upload:hover div:last-child {
+    color: #6366f1;
+}
+
+/* 6. First and Last Name Grid */
+.first_last_name {
+    display: flex;
+    gap: 12px;
+}
+
+.first_last_name input {
+    flex: 1; /* Makes them share the space equally */
+}
+
+/* 7. Input Styling */
+form input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #1f2937;
+    background-color: #f9fafb;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+form input::placeholder {
+    color: #9ca3af;
+}
+
+/* Smooth glowing border when typing */
+form input:focus {
+    border-color: #6366f1;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+/* 8. Mobile Responsiveness */
+@media (max-width: 480px) {
+    .first_last_name {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .container {
+        padding: 30px 24px;
+    }
+}
+
+/* Submit Button */
+.submit-btn {
+    margin-top: 10px;
+    padding: 14px;
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #4f46e5;
+}
+
+.login-redirect {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6b7280; /* Nice readable gray */
+}
+
+.login-redirect span {
+    color: #6366f1; /* Brand blue/indigo */
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-redirect span:hover {
+    color: #4f46e5; /* Darker blue on hover */
+    text-decoration: underline;
+}

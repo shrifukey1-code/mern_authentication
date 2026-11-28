@@ -1,0 +1,29 @@
+1.sbhse pehele apne ko usercreate krna pdenga database me save krna pdenga ,fir dekhna pdenga ki sameuser exist hai ki nhi//
+2.password ko hash krna pdenga bcryptjs se 
+3.CREATE USER KRANA PDENGA/
+4.TOKEN GENERATE KRNA PDENGA USING JWT
+5.TOKEN KO FIR COOKIES ME STORE KRNA PDENGA
+
+
+
+
+
+
+//////////////
+
+Backend MERN Interview Priority (Most Important)
+Node.js Basics
+Express Routing
+Middleware
+MongoDB CRUD
+Mongoose Schema & Models
+JWT Authentication
+bcrypt Password Hashing
+CORS
+MVC Architecture
+Async/Await
+Error Handling
+Pagination & Search
+File Upload (Multer)
+Populate & Relationships
+Deployment
